@@ -124,5 +124,5 @@ export function getAdjacentSeason(
 }
 
 export function publicAsset(path: string): string {
-  return `/${path.replace(/^\/+/, '')}`;
+  return `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
 }
