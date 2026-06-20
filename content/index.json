@@ -1,0 +1,314 @@
+{
+  "terms": [
+    {
+      "id": "lichun",
+      "name": "立春",
+      "pinyin": "Lìchūn",
+      "order": 1,
+      "season": "spring",
+      "solarDate": "2月3—5日",
+      "sunLongitude": 315
+    },
+    {
+      "id": "yushui",
+      "name": "雨水",
+      "pinyin": "Yǔshuǐ",
+      "order": 2,
+      "season": "spring",
+      "solarDate": "2月18—20日",
+      "sunLongitude": 330
+    },
+    {
+      "id": "jingzhe",
+      "name": "惊蛰",
+      "pinyin": "Jīngzhé",
+      "order": 3,
+      "season": "spring",
+      "solarDate": "3月5—7日",
+      "sunLongitude": 345
+    },
+    {
+      "id": "chunfen",
+      "name": "春分",
+      "pinyin": "Chūnfēn",
+      "order": 4,
+      "season": "spring",
+      "solarDate": "3月20—22日",
+      "sunLongitude": 0
+    },
+    {
+      "id": "qingming",
+      "name": "清明",
+      "pinyin": "Qīngmíng",
+      "order": 5,
+      "season": "spring",
+      "solarDate": "4月4—6日",
+      "sunLongitude": 15
+    },
+    {
+      "id": "guyu",
+      "name": "谷雨",
+      "pinyin": "Gǔyǔ",
+      "order": 6,
+      "season": "spring",
+      "solarDate": "4月19—21日",
+      "sunLongitude": 30
+    },
+    {
+      "id": "lixia",
+      "name": "立夏",
+      "pinyin": "Lìxià",
+      "order": 7,
+      "season": "summer",
+      "solarDate": "5月5—7日",
+      "sunLongitude": 45
+    },
+    {
+      "id": "xiaoman",
+      "name": "小满",
+      "pinyin": "Xiǎomǎn",
+      "order": 8,
+      "season": "summer",
+      "solarDate": "5月20—22日",
+      "sunLongitude": 60
+    },
+    {
+      "id": "mangzhong",
+      "name": "芒种",
+      "pinyin": "Mángzhòng",
+      "order": 9,
+      "season": "summer",
+      "solarDate": "6月5—7日",
+      "sunLongitude": 75
+    },
+    {
+      "id": "xiazhi",
+      "name": "夏至",
+      "pinyin": "Xiàzhì",
+      "order": 10,
+      "season": "summer",
+      "solarDate": "6月21—22日",
+      "sunLongitude": 90
+    },
+    {
+      "id": "xiaoshu",
+      "name": "小暑",
+      "pinyin": "Xiǎoshǔ",
+      "order": 11,
+      "season": "summer",
+      "solarDate": "7月6—8日",
+      "sunLongitude": 105
+    },
+    {
+      "id": "dashu",
+      "name": "大暑",
+      "pinyin": "Dàshǔ",
+      "order": 12,
+      "season": "summer",
+      "solarDate": "7月22—24日",
+      "sunLongitude": 120
+    },
+    {
+      "id": "liqiu",
+      "name": "立秋",
+      "pinyin": "Lìqiū",
+      "order": 13,
+      "season": "autumn",
+      "solarDate": "8月7—9日",
+      "sunLongitude": 135
+    },
+    {
+      "id": "chushu",
+      "name": "处暑",
+      "pinyin": "Chǔshǔ",
+      "order": 14,
+      "season": "autumn",
+      "solarDate": "8月22—24日",
+      "sunLongitude": 150
+    },
+    {
+      "id": "bailu",
+      "name": "白露",
+      "pinyin": "Báilù",
+      "order": 15,
+      "season": "autumn",
+      "solarDate": "9月7—9日",
+      "sunLongitude": 165
+    },
+    {
+      "id": "qiufen",
+      "name": "秋分",
+      "pinyin": "Qiūfēn",
+      "order": 16,
+      "season": "autumn",
+      "solarDate": "9月22—24日",
+      "sunLongitude": 180
+    },
+    {
+      "id": "hanlu",
+      "name": "寒露",
+      "pinyin": "Hánlù",
+      "order": 17,
+      "season": "autumn",
+      "solarDate": "10月8—9日",
+      "sunLongitude": 195
+    },
+    {
+      "id": "shuangjiang",
+      "name": "霜降",
+      "pinyin": "Shuāngjiàng",
+      "order": 18,
+      "season": "autumn",
+      "solarDate": "10月23—24日",
+      "sunLongitude": 210
+    },
+    {
+      "id": "lidong",
+      "name": "立冬",
+      "pinyin": "Lìdōng",
+      "order": 19,
+      "season": "winter",
+      "solarDate": "11月7—8日",
+      "sunLongitude": 225
+    },
+    {
+      "id": "xiaoxue",
+      "name": "小雪",
+      "pinyin": "Xiǎoxuě",
+      "order": 20,
+      "season": "winter",
+      "solarDate": "11月22—23日",
+      "sunLongitude": 240
+    },
+    {
+      "id": "daxue",
+      "name": "大雪",
+      "pinyin": "Dàxuě",
+      "order": 21,
+      "season": "winter",
+      "solarDate": "12月6—8日",
+      "sunLongitude": 255
+    },
+    {
+      "id": "dongzhi",
+      "name": "冬至",
+      "pinyin": "Dōngzhì",
+      "order": 22,
+      "season": "winter",
+      "solarDate": "12月21—23日",
+      "sunLongitude": 270
+    },
+    {
+      "id": "xiaohan",
+      "name": "小寒",
+      "pinyin": "Xiǎohán",
+      "order": 23,
+      "season": "winter",
+      "solarDate": "1月5—7日",
+      "sunLongitude": 285
+    },
+    {
+      "id": "dahan",
+      "name": "大寒",
+      "pinyin": "Dàhán",
+      "order": 24,
+      "season": "winter",
+      "solarDate": "1月20—21日",
+      "sunLongitude": 300
+    }
+  ],
+  "seasons": [
+    {
+      "id": "spring",
+      "name": "春",
+      "title": "万物生长",
+      "terms": [
+        "lichun",
+        "yushui",
+        "jingzhe",
+        "chunfen",
+        "qingming",
+        "guyu"
+      ],
+      "palette": {
+        "primary": "#7BA17D",
+        "accent": "#E8A0BF",
+        "deep": "#3F5E4E",
+        "light": "#F4F7F0",
+        "ink": "#2C3A30",
+        "g1": "#DCE8D5",
+        "g2": "#A8C6A0"
+      },
+      "intro": "东风解冻，蛰虫始振。立春的枝条泛起淡淡青晕，芽苞如米，饱含一冬的沉默。雨水三候，草木萌动，细密如针脚，无声绣出满山淡绿。惊蛰雷发，桃花水涨，黄鹂鸣深树，田家始耕。春分玄鸟至，日夜均而寒暑平，海棠垂露，梨花堆雪。清明时节，桐始华，虹始见，天地澄明，人们踏青插柳，追思如缕。谷雨萍生，戴胜降桑，雨润百谷，秧针出水，牡丹吐蕊，楝花风起，春光将尽。春是天地间最温柔的苏醒，万物以此为序，生长如诗。"
+    },
+    {
+      "id": "summer",
+      "name": "夏",
+      "title": "繁盛炽烈",
+      "terms": [
+        "lixia",
+        "xiaoman",
+        "mangzhong",
+        "xiazhi",
+        "xiaoshu",
+        "dashu"
+      ],
+      "palette": {
+        "primary": "#3E8B7E",
+        "accent": "#E0879A",
+        "deep": "#1F4E46",
+        "light": "#EEF4EE",
+        "ink": "#1C3A33",
+        "g1": "#BFE0D2",
+        "g2": "#4C9C86"
+      },
+      "intro": "从第一声蝉鸣开始，我便知道是你。万物走向繁盛的顶点，光与热毫无保留地倾泻。麦穗在干热风里灌浆，稻秧在水田中分行，万物以近乎炽烈的姿态完成自己——立夏的初盛、小满的将盈、芒种的金黄、夏至的极阳，直至小暑大暑里连风都凝滞的午后。雷雨来得暴烈，去得也干脆，像天地间一场短暂的问答。池塘草深，蛙声如鼓；瓜果在叶蔓间暗自蓄满糖分，腐草里飞出流萤。日影悠长，生机满溢，我在这里，赠你一季丰沛的明亮与生长。"
+    },
+    {
+      "id": "autumn",
+      "name": "秋",
+      "title": "清朗丰收",
+      "terms": [
+        "liqiu",
+        "chushu",
+        "bailu",
+        "qiufen",
+        "hanlu",
+        "shuangjiang"
+      ],
+      "palette": {
+        "primary": "#C77B3B",
+        "accent": "#8A9A5B",
+        "deep": "#6E3D1F",
+        "light": "#F7F2E9",
+        "ink": "#3A2A1C",
+        "g1": "#EBD9B8",
+        "g2": "#C9893E"
+      },
+      "intro": "当梧桐飘落第一片金黄，立秋便携着凉风叩响季节的门扉。处暑敛去骄阳的锋芒，天空铺开澄澈的琉璃蓝。白露垂珠，月泻清霜，秋虫织着清凉夜曲。秋分如秤，称量昼夜，稻田翻涌着金涛，枝头挂满柿红橘黄的丰盈。寒露浸衣，菊始黄华，归雁衔走最后一丝暑气。待到霜降，露凝为霜，枫叶流丹，银杏铺锦，天地清肃，风骨沉静，万物归藏，余味悠长。"
+    },
+    {
+      "id": "winter",
+      "name": "冬",
+      "title": "静谧收藏",
+      "terms": [
+        "lidong",
+        "xiaoxue",
+        "daxue",
+        "dongzhi",
+        "xiaohan",
+        "dahan"
+      ],
+      "palette": {
+        "primary": "#4A6B8A",
+        "accent": "#B23A48",
+        "deep": "#1E2A3A",
+        "light": "#F2F5F8",
+        "ink": "#20303F",
+        "g1": "#D6E2EC",
+        "g2": "#5A7894"
+      },
+      "intro": "朔风收束秋光，大地上演最后的谢幕。立冬，水初冰，地始冻，万物敛藏。小雪轻洒，如尘似雾，悄然挂上檐角；大雪纷飞，山河尽白，天地一色。冬至夜长，一阳来复，围炉夜话，炭火明灭，茶烟静袅。小寒梅萼含馨，大寒冰棱垂晶。霜凝枯枝，月照积雪，寂然中自有大美。时日沉缓，万物归根，听见静默的声响。冬，静谧收藏的季节，将所有的喧嚣过滤成素朴，将繁华收纳入种子。在最深的寒冷里，有一团暖意正待破土迎春。"
+    }
+  ]
+}
