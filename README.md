@@ -4,6 +4,8 @@
 
 React + TypeScript + Vite｜29 个页面｜水墨 × 现代极简
 
+🔗 **在线预览**：[guoxinshuo117.github.io/24jieqi](https://guoxinshuo117.github.io/24jieqi/)
+
 ---
 
 ## ✨ 特性
